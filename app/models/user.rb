@@ -3,4 +3,5 @@ class User < ApplicationRecord
   validates :password, presence: true, format: { with: /(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[#$%&@]).{8,}/, message: "Password requires eight or more characters, a lowercase letter, a capital letter, a number, and a special character." }
 
   has_many :posts
+  has_many :comments
 end
